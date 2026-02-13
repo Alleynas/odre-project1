@@ -1,0 +1,23 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/backendodlo/backend/backend-ai/venv/Scripts/python.exe",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/backendodlo/backend/backend-ai/venv/Lib/site-packages"
+  ],
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.diagnosticMode": "workspace",
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.python",
+    "editor.formatOnSave": true
+  },
+  "basedpyright.analysis.typeCheckingMode": "basic",
+  "basedpyright.analysis.autoImportCompletions": true,
+  "basedpyright.analysis.diagnosticMode": "workspace",
+  "basedpyright.analysis.extraPaths": [
+    "${workspaceFolder}/backendodlo/backend/backend-ai/venv/Lib/site-packages"
+  ],
+  "basedpyright.analysis.venvPath": "${workspaceFolder}/backendodlo/backend/backend-ai",
+  "basedpyright.analysis.venv": "venv",
+  "basedpyright.analysis.pythonVersion": "3.13"
+}
+

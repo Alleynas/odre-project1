@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+openai
+python-multipart
+python-dotenv
+pillow
+opencv-python
+numpy
+requests
+# For production (actual models):
+# diffusers
+# transformers
+# accelerate
+# safetensors
+# torch
+# torchvision

@@ -1,0 +1,26 @@
+{
+  "include": [
+    "backendodlo/backend/backend-ai"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "**/node_modules",
+    "**/venv"
+  ],
+  "executionEnvironments": [
+    {
+      "root": "backendodlo/backend/backend-ai",
+      "pythonVersion": "3.13",
+      "pythonPlatform": "Windows",
+      "venvPath": "backendodlo/backend/backend-ai",
+      "venv": "venv",
+      "extraPaths": [
+        "backendodlo/backend/backend-ai/venv/Lib/site-packages"
+      ]
+    }
+  ],
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "warning",
+  "reportMissingTypeStubs": false
+}
+
